@@ -1,0 +1,151 @@
+:root{
+    --primary-color: #f3e6d8ff;
+    --secondary-color: #e4ded8ff;
+    --color-light: #5f574eff;
+    --color-dark: #302d2cff;
+    --color-brown: #854632ff;
+    --color-rose: #7b284fff;
+    --color-rose50: #fff5faff;
+    --color-white: #ffffffff;
+    --font-style: "Young Serif", serif;
+    --font-out: "Outfit", sans-serif;
+}
+
+body, html{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: var(--color-light);
+}
+
+h1, h2{
+    font-family: var(--font-style);
+    font-weight: 400;
+    font-style: normal;
+}
+
+li, td, legend{
+    font-family: var(--font-out);
+    font-weight: 400;
+}
+
+p{
+    font-size: 15px;
+    font-family: var(--font-out);
+}
+
+.omellete{
+    margin-bottom: 28px;
+}
+
+.container{
+    width: 600px;
+    background-color: var(--color-white);
+    padding: 2rem;
+    border-radius: 18px;
+    margin: 20px auto;
+}
+
+.image img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+.preparation{
+    background-color: var(--color-rose50);
+    padding: 2px 2px 2px 16px;
+    border-radius: 8px;
+}
+
+.preparation h2{
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-left: 14px;
+    color: var(--color-rose);
+    font-family: var(--font-out);
+}
+
+.preparation ul{
+    line-height: 1.8;
+}
+
+.preparation ul li{
+    padding-left: 12px;
+}
+
+.Ingredients{
+    border-bottom: 1px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+.Ingredients ul li{
+    line-height: 1.8;
+    padding-left: 15px;
+}
+
+.Ingredients li::marker{
+    color: var(--color-brown); 
+}
+
+.instructions{
+    border-bottom: 1px solid var(--secondary-color);
+    padding-bottom: 16px;
+    padding-top: 8px;
+}
+
+.instructions ol li{
+    padding-left: 12px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.instructions li::marker{
+    color: var(--color-brown)
+}
+
+.color-title h2{
+    color: var(--color-brown)
+}
+
+
+.nutri table{
+    width: 90%;
+    border-collapse: collapse;
+}
+
+.nutri table tr:not(:last-child){
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+td b{
+    color: var(--color-brown);
+}
+
+
+td{
+    padding: .50rem; 
+    /* border-bottom: 1px solid black; */
+}
+
+
+table{
+    margin-top: 12px;
+    margin-left: 24px;
+}
+
+.attribution{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
